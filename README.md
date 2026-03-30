@@ -1,5 +1,7 @@
 # 微信视频号下载器
 
+> 本项目 Fork 自 [ltaoo/wx_channels_download](https://github.com/ltaoo/wx_channels_download)
+
 体积小、使用简单、支持 macOS 和 Windows 系统。
 
 ## 250808 更新
